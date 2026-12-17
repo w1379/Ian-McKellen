@@ -1,6 +1,6 @@
 # Ian McKellen
 
-[中文版](README.md)　/　[Portrait](docs/portrait.md)　/　[Film production](docs/film.md)　/　[Credits](THIRD_PARTY.md)
+[中文版](README.md)　/　[Creative prompts](docs/prompt.en.md)　/　[Portrait](docs/portrait.md)　/　[Film production](docs/film.md)　/　[Credits](THIRD_PARTY.md)
 
 ![The first frame on Waverley Bridge](docs/gallery/bridge.webp)
 

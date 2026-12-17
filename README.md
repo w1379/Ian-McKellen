@@ -1,6 +1,6 @@
 # Ian McKellen · 伊恩·麦克莱恩
 
-[English](README.en.md)　/　[重建头雕](REBUILD.md)　/　[拍摄短片](docs/film.md)　/　[许可与署名](THIRD_PARTY.md)
+[English](README.en.md)　/　[创作提示词](docs/prompt.md)　/　[重建头雕](REBUILD.md)　/　[拍摄短片](docs/film.md)　/　[许可与署名](THIRD_PARTY.md)
 
 ![韦弗利桥上的埃里克，短片第一帧](docs/gallery/bridge.webp)
 
