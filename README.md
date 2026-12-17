@@ -28,7 +28,7 @@
 </p>
 <p align="center">
   <a href="docs/gallery/still.webp"><img src="docs/gallery/still.webp" width="32%" alt="闭目"></a>
-  <a href="docs/gallery/joy.webp"><img src="docs/gallery/joy.webp" width="32%" alt="笑意"></a>
+  <a href="docs/gallery/listen.webp"><img src="docs/gallery/listen.webp" width="32%" alt="倾听"></a>
   <a href="docs/gallery/wrath.webp"><img src="docs/gallery/wrath.webp" width="32%" alt="怒意"></a>
 </p>
 

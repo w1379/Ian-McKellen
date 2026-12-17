@@ -28,7 +28,7 @@ The two images below show the same expression from the same camera. [Drag the sl
 </p>
 <p align="center">
   <a href="docs/gallery/still.webp"><img src="docs/gallery/still.webp" width="32%" alt="Eyes closed"></a>
-  <a href="docs/gallery/joy.webp"><img src="docs/gallery/joy.webp" width="32%" alt="Joy"></a>
+  <a href="docs/gallery/listen.webp"><img src="docs/gallery/listen.webp" width="32%" alt="Listening"></a>
   <a href="docs/gallery/wrath.webp"><img src="docs/gallery/wrath.webp" width="32%" alt="Anger"></a>
 </p>
 

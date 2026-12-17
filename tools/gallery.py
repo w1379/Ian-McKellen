@@ -8,6 +8,7 @@ GALLERY = ROOT / 'docs/gallery'
 PORTRAITS = {
     'foundry': ('22_Foundry', 1440), 'sculpt': ('22_Foundry_Clay', 1360),
     'wry': ('16_Wry', 1200), 'above': ('20_Above', 1200), 'regard': ('17_Regard', 1200),
+    'listen': ('02_Listen', 1200),
     'wrath': ('19_Wrath', 1200), 'joy': ('21_Joy', 1200), 'still': ('18_Still', 1200),
 }
 
@@ -18,6 +19,8 @@ def write(source, name, width, frame=None):
         sec,skip=divmod(frame-1,30)
         command += ['-ss',str(sec)]
         filters += f'trim=start_frame={skip},'
+    if name == 'listen':
+        filters += 'crop=ih*4/5:ih:(iw-ow)*0.94:0,'
     filters += f'scale={width}:-2:flags=lanczos'
     if frame is not None:
         filters += ':in_color_matrix=bt709:in_range=limited:out_color_matrix=bt601:out_range=limited'
