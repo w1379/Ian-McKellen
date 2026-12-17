@@ -1,25 +1,23 @@
-# Ian McKellen · 伊恩·麦克莱恩
+# 万磁王 Magneto · Blender 3D 人物建模
 
 [English](README.en.md)　/　[创作提示词](docs/prompt.md)　/　[重建头雕](REBUILD.md)　/　[拍摄短片](docs/film.md)　/　[许可与署名](THIRD_PARTY.md)
 
-**GPT-6.3 Astra · Codex · Blender · Python**
+我用 Blender 重建了伊恩·麦克莱恩（Ian McKellen）在《X 战警》中饰演的万磁王（Magneto）。我在 Codex 中用 GPT-6.3 Astra 编写 Python 脚本，从空场景开始构建头雕、头盔和面部表情控制系统。运行脚本即可在本地生成可编辑的 `.blend` 工程。
 
-**[观看《万磁王 · 钢铁巨环》与灰模对比](https://w1379.com/works/iron-ring/)**　/　[哔哩哔哩](https://www.bilibili.com/video/BV1HsmXzXESD/)　/　[X](https://x.com/w1379_/status/2133388597793558759)
+**[查看万磁王灰模对比和短片《钢铁巨环》](https://w1379.com/works/magneto/)**　/　[哔哩哔哩](https://www.bilibili.com/video/BV1HsmXzXESD/)　/　[X](https://x.com/w1379_/status/2133388597793558759)
 
 ![韦弗利桥上的埃里克，短片第一帧](docs/gallery/bridge.webp)
 
-雨后的爱丁堡，两个老朋友还在为一盘没下完的棋争论。查尔斯忽然不说话了。
+我用这个模型制作了 50 秒的同人短片《钢铁巨环》（The Iron Ring）。另一颗地球从平行宇宙闯进了爱丁堡的夜空。
 
-我在 Codex 中用 GPT-6.3 Astra 编写 Python 脚本，从 Blender 的空场景开始，重建了伊恩·麦克莱恩（Ian McKellen）饰演的万磁王（Magneto）。我给这张脸加上表情和口型，拍成了 50 秒的同人短片《钢铁巨环》（The Iron Ring）。
-
-下图是同一机位、同一表情的渲染与灰模。拖动[作品页上的滑块](https://w1379.com/works/iron-ring/#portrait)，可以逐一对照眼睑、嘴角和脸颊的细节。
+下图是同一机位、同一表情的渲染与灰模。拖动[作品页上的滑块](https://w1379.com/works/magneto/#portrait)，可以逐一对照眼睑、嘴角和脸颊的细节。
 
 <p align="center">
   <a href="docs/gallery/foundry.webp"><img src="docs/gallery/foundry.webp" width="49%" alt="决意与倾听"></a>
   <a href="docs/gallery/sculpt.webp"><img src="docs/gallery/sculpt.webp" width="49%" alt="同机位灰模"></a>
 </p>
 
-## 同一张脸
+## 万磁王的表情
 
 <p align="center">
   <a href="docs/gallery/wry.webp"><img src="docs/gallery/wry.webp" width="32%" alt="侧笑"></a>

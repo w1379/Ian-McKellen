@@ -1,25 +1,23 @@
-# Ian McKellen
+# Magneto in Blender · A 3D portrait of Ian McKellen
 
 [中文版](README.md)　/　[Creative prompts](docs/prompt.en.md)　/　[Portrait](docs/portrait.md)　/　[Film production](docs/film.md)　/　[Credits](THIRD_PARTY.md)
 
-**GPT-6.3 Astra · Codex · Blender · Python**
+I modeled Ian McKellen as Magneto from *X-Men* in Blender. I used GPT-6.3 Astra in Codex to write the Python scripts that build the head, helmet and facial controls from an empty scene. Run them to generate the editable `.blend` files locally.
 
-**[Watch Magneto · The Iron Ring and compare the clay render](https://w1379.com/en/works/iron-ring/)**　/　[Bilibili](https://www.bilibili.com/video/BV1HsmXzXESD/)　/　[X](https://x.com/w1379_/status/2133388597793558759)
+**[Explore the 3D portrait and watch The Iron Ring](https://w1379.com/en/works/magneto/)**　/　[Bilibili](https://www.bilibili.com/video/BV1HsmXzXESD/)　/　[X](https://x.com/w1379_/status/2133388597793558759)
 
 ![The first frame on Waverley Bridge](docs/gallery/bridge.webp)
 
-Two old friends are arguing about an unfinished game of chess. Halfway across Waverley Bridge, Charles falls silent.
+I animated the portrait for *The Iron Ring*, a 50-second fan film in which a second Earth breaks through from a parallel universe into the skies over Edinburgh.
 
-I used GPT-6.3 Astra in Codex to write Python scripts that build a 3D portrait of Ian McKellen as Magneto from an empty Blender scene. I then animated the portrait for *The Iron Ring*, a 50-second fan film.
-
-The two images below show the same expression from the same camera. [Drag the slider](https://w1379.com/en/works/iron-ring/#portrait) to compare the eyelids, cheeks and corners of the mouth in clay and in the finished render.
+The two images below show the same expression from the same camera. [Drag the slider](https://w1379.com/en/works/magneto/#portrait) to compare the eyelids, cheeks and corners of the mouth in clay and in the finished render.
 
 <p align="center">
   <a href="docs/gallery/foundry.webp"><img src="docs/gallery/foundry.webp" width="49%" alt="Resolve and attention"></a>
   <a href="docs/gallery/sculpt.webp"><img src="docs/gallery/sculpt.webp" width="49%" alt="Same camera and expression in clay"></a>
 </p>
 
-## One face
+## Facial expressions
 
 <p align="center">
   <a href="docs/gallery/wry.webp"><img src="docs/gallery/wry.webp" width="32%" alt="Wry smile"></a>
