@@ -1,8 +1,10 @@
-# Magneto in Blender · A 3D portrait of Ian McKellen
+# Magneto · Realistic human modeling with GPT-6.3 Astra and Blender
 
 [中文版](README.md)　/　[Creative prompts](docs/prompt.en.md)　/　[Portrait](docs/portrait.md)　/　[Film production](docs/film.md)　/　[Credits](THIRD_PARTY.md)
 
-I modeled Ian McKellen as Magneto from *X-Men* in Blender. I used GPT-6.3 Astra in Codex to write the Python scripts that build the head, helmet and facial controls from an empty scene. Run them to generate the editable `.blend` files locally.
+Can you recognize Ian McKellen as Magneto from *X-Men* by the shape of his eyes and mouth alone? The clay render strips away the skin textures and beard so you can judge the likeness for yourself.
+
+For this 3D portrait case study, I used GPT-6.3 Astra in Codex to write Python scripts that build the head, helmet and facial controls from an empty scene. [Rebuild the portrait](REBUILD.md) to inspect the clay model and the shaded version as separate, editable `.blend` files.
 
 **[Explore the 3D portrait and watch The Iron Ring](https://w1379.com/en/works/magneto/)**　/　[Bilibili](https://www.bilibili.com/video/BV1HsmXzXESD/)　/　[X](https://x.com/w1379_/status/2133388597793558759)
 

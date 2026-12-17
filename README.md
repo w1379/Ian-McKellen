@@ -1,8 +1,10 @@
-# 万磁王 Magneto · Blender 3D 人物建模
+# 万磁王 Magneto · 用 GPT-6.3 Astra 和 Blender 做真实人物建模
 
 [English](README.en.md)　/　[创作提示词](docs/prompt.md)　/　[重建头雕](REBUILD.md)　/　[拍摄短片](docs/film.md)　/　[许可与署名](THIRD_PARTY.md)
 
-我用 Blender 重建了伊恩·麦克莱恩（Ian McKellen）在《X 战警》中饰演的万磁王（Magneto）。我在 Codex 中用 GPT-6.3 Astra 编写 Python 脚本，从空场景开始构建头雕、头盔和面部表情控制系统。运行脚本即可在本地生成可编辑的 `.blend` 工程。
+这个真实人物建模案例取材于伊恩·麦克莱恩（Ian McKellen）在《X 战警》中饰演的万磁王。去掉皮肤贴图和胡须，光凭灰模上的眼窝、眼睑和嘴角，你还能认出他吗？
+
+我在 Codex 里用 GPT-6.3 Astra 编写 Python 脚本，从空白的 Blender 场景开始构建头雕、头盔和面部表情控制系统。运行[重建指南](REBUILD.md)里的脚本可以在本地生成两份可编辑的 `.blend` 工程，分别查看灰模和最终材质。
 
 **[查看万磁王灰模对比和短片《钢铁巨环》](https://w1379.com/works/magneto/)**　/　[哔哩哔哩](https://www.bilibili.com/video/BV1HsmXzXESD/)　/　[X](https://x.com/w1379_/status/2133388597793558759)
 
