@@ -4,7 +4,7 @@
 
 Can you recognize Ian McKellen as Magneto from *X-Men* by the shape of his eyes and mouth alone? The clay render strips away the skin textures and beard so you can judge the likeness for yourself.
 
-For this 3D portrait case study, I used GPT-6.3 Astra in Codex to write Python scripts that build the head, helmet and facial controls from an empty scene. [Rebuild the portrait](REBUILD.md) to inspect the clay model and the shaded version as separate, editable `.blend` files.
+For this 3D character modeling case study, I used GPT-6.3 Astra in Codex to write Python scripts that build the head, helmet and facial controls from an empty scene. [Rebuild the portrait](REBUILD.md) to inspect the clay model and the shaded version as separate, editable `.blend` files.
 
 **[Explore the 3D portrait and watch The Iron Ring](https://w1379.com/en/works/magneto/)**　/　[Bilibili](https://www.bilibili.com/video/BV1HsmXzXESD/)　/　[X](https://x.com/w1379_/status/2133388597793558759)
 
@@ -33,6 +33,13 @@ The two images below show the same expression from the same camera. [Drag the sl
 </p>
 
 All six studies come from a single mesh. Start with a blend of two expressions, then adjust gaze, lids, cheeks, lips, jaw and tongue. The rig has **18 starting poses, 56 manual controls and 64 facial shape keys**. Eyebrows, lashes and beard follow the deforming skin.
+
+### Realistic human modeling examples to try in Blender
+
+After you [rebuild the portrait](REBUILD.md), open `deliver/Magneto.blend` or `deliver/Sculpt.blend`. Select `00 / Portrait` under `00 | Portrait controls` in the Outliner, then open **Object Properties → Custom Properties**.
+
+- **Recreate the [Foundry expression](docs/gallery/foundry.webp).** Blend resolve (`Pose = 1`) with listening (`Pose B = 16`). Set `Mix = 0.4` and `Amount = 0.85`. Move the mix slider to see how the expression changes around the eyes.
+- **Watch the eyelids follow the gaze.** Start from a neutral pose, set `LookX` to 12°, then slowly raise `LookZ` to 6°. Watch the upper lids as the irises move.
 
 [The portrait notes](docs/portrait.md) describe the shapes, measurements and controls. The scripts calculate the geometry using local measurements and procedural modelling. No character mesh, face scan or stock expression library is included.
 
