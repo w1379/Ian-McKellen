@@ -1,0 +1,552 @@
+{
+  "Road": {
+    "source": {
+      "id": "0621",
+      "title": "Night after rain",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/0621.wav",
+      "url": "https://bigsoundbank.com/night-after-rain-s0621.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 67.07666666666667,
+      "channels": 2,
+      "sha256": "af066ef5491d37262aea4aa932e4c9cd70ff28315d89980ab19f47f91a1768d7"
+    },
+    "file": "Road.wav",
+    "frames": [
+      192000,
+      2064000
+    ],
+    "bits": 16,
+    "channels": 2,
+    "sha256": "b801a182cfa03e40e642dc55323c6eef2d369be03586f9538e5868cc1a479e79"
+  },
+  "Tyres": {
+    "source": {
+      "id": "0574",
+      "title": "Truck: Passage on a wet floor",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/0574.wav",
+      "url": "https://bigsoundbank.com/truck-passage-on-a-wet-floor-s0574.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 33.94925,
+      "channels": 2,
+      "sha256": "057b229f637cf6bf6a413dab83e06202ea111287880e01bd96e710d3f650cc40"
+    },
+    "file": "Tyres.wav",
+    "frames": [
+      0,
+      1629564
+    ],
+    "bits": 16,
+    "channels": 2,
+    "sha256": "a294563671cabb6400a482a28b753d07c3687d0e72e95245a5c4b63f2c683268"
+  },
+  "Pass": {
+    "source": {
+      "id": "0123",
+      "title": "Under a highway bridge",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/0123.wav",
+      "url": "https://bigsoundbank.com/under-a-highway-bridge-s0123.html",
+      "license": "CC0",
+      "rate": 44100,
+      "duration": 55.70467120181406,
+      "channels": 1,
+      "sha256": "734e428214cbb41a6d02140979f86e9e454735d67ddfc4b8ead31d8cbad3d918"
+    },
+    "file": "Pass.wav",
+    "frames": [
+      1058400,
+      1675800
+    ],
+    "bits": 16,
+    "channels": 1,
+    "sha256": "5f69d3fe7b4ef181f5bf82d96af794d2aaa53469b5ffc5322c66048c31f7dc94"
+  },
+  "Rail": {
+    "source": {
+      "id": "2723",
+      "title": "Train in Station #1",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/2723.wav",
+      "url": "https://bigsoundbank.com/train-in-station-1-s2723.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 112.11664583333334,
+      "channels": 2,
+      "sha256": "552dc375590cffeeb549c4a9a60bc821c7963f22aa51485981b09295e63b7be5"
+    },
+    "file": "Rail.wav",
+    "frames": [
+      1392000,
+      2064000
+    ],
+    "bits": 24,
+    "channels": 1,
+    "sha256": "50515cd291107507059ee782cd7eb0caffc63ed375b93a00855871462292f377"
+  },
+  "Rookery": {
+    "source": {
+      "id": "2573",
+      "title": "Gulls on the Harbor",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/2573.wav",
+      "url": "https://bigsoundbank.com/gulls-on-the-harbor-s2573.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 114.05010416666667,
+      "channels": 2,
+      "sha256": "dc751c83958bc2001b55a0845b62bdd6f27ccb953f09a38dac3edf8f4e5a216a"
+    },
+    "file": "Rookery.wav",
+    "frames": [
+      504000,
+      768000
+    ],
+    "bits": 24,
+    "channels": 1,
+    "sha256": "061b96ffd80763d81afaad292782e40a937fbe7563958b08219003db84b1be80"
+  },
+  "Birds": {
+    "source": {
+      "id": "2573",
+      "title": "Gulls on the Harbor",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/2573.wav",
+      "url": "https://bigsoundbank.com/gulls-on-the-harbor-s2573.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 114.05010416666667,
+      "channels": 2,
+      "sha256": "dc751c83958bc2001b55a0845b62bdd6f27ccb953f09a38dac3edf8f4e5a216a"
+    },
+    "file": "Birds.wav",
+    "frames": [
+      4800000,
+      5184000
+    ],
+    "bits": 24,
+    "channels": 1,
+    "sha256": "0a5a4ad2bec30691d1e7e9e96466c16db4df66def09905f6982421bccd28cbbd"
+  },
+  "Water": {
+    "source": {
+      "id": "1290",
+      "title": "Rain on Puddle",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/1290.wav",
+      "url": "https://bigsoundbank.com/rain-on-puddle-s1290.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 77.964375,
+      "channels": 1,
+      "sha256": "412c59465f8b2c1e0d6f5d44b5a38d3b916347d2de2f38f4c2c360cf6788c06c"
+    },
+    "file": "Water.wav",
+    "frames": [
+      288000,
+      1728000
+    ],
+    "bits": 24,
+    "channels": 1,
+    "sha256": "b7be3be946d41d52223367fb85ec7e51cbdda851c8ff3839a79f1bd458208c0e"
+  },
+  "Stone": {
+    "source": {
+      "id": "0606",
+      "title": "Step, Shoe on Stone Staircase",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/0606.wav",
+      "url": "https://bigsoundbank.com/step-shoe-on-stone-staircase-s0606.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 26.507916666666667,
+      "channels": 1,
+      "sha256": "0a1291ca97d6c63ea00777d20e27ff39cd48093c6a3a0da74dc47b21b9a56bf0"
+    },
+    "file": "Stone.wav",
+    "frames": [
+      0,
+      1272380
+    ],
+    "bits": 16,
+    "channels": 1,
+    "sha256": "2921aa401ed6397721f601732b0d0411a3e63e94206d83c78487f575ef278a91"
+  },
+  "Grit": {
+    "source": {
+      "id": "0514",
+      "title": "Footsteps, Shoe on Concrete",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/0514.wav",
+      "url": "https://bigsoundbank.com/footsteps-shoe-on-concrete-s0514.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 10.0080625,
+      "channels": 1,
+      "sha256": "e424c7d07c7197f0d9aa5e3570de72d2572c1930984a92254013fa5e8fa76397"
+    },
+    "file": "Grit.wav",
+    "frames": [
+      0,
+      480387
+    ],
+    "bits": 16,
+    "channels": 1,
+    "sha256": "237f0c18af1e6176cfd76cd9517ea78d8c270093932cf19514b6b2e7a5093f0a"
+  },
+  "Canvas": {
+    "source": {
+      "id": "0576",
+      "title": "Canvas bag on floor",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/0576.wav",
+      "url": "https://bigsoundbank.com/canvas-bag-on-floor-s0576.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 7.28525,
+      "channels": 1,
+      "sha256": "90ee960a18cc96ca29bc97ad9ca724fd81cb13189e3483e8b587a0a8e82ef8a9"
+    },
+    "file": "Canvas.wav",
+    "frames": [
+      0,
+      349692
+    ],
+    "bits": 16,
+    "channels": 1,
+    "sha256": "8f5c7d0e80191d1a530ed574b2303f13f7787769e2cc9642cc6b7c58bf955c75"
+  },
+  "Fold": {
+    "source": {
+      "id": "1104",
+      "title": "Synthetic Coat Rubbed",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/1104.wav",
+      "url": "https://bigsoundbank.com/synthetic-coat-rubbed-s1104.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 8.394270833333334,
+      "channels": 1,
+      "sha256": "83083dc075bac4a17955604f096dd07db40a048cd3ea1ab0aebdd84e93d17ef6"
+    },
+    "file": "Fold.wav",
+    "frames": [
+      0,
+      402925
+    ],
+    "bits": 16,
+    "channels": 1,
+    "sha256": "a9b126400c2ceaca7d93db134f0da4240516b1f5be006079ca1b2102b67ebf16"
+  },
+  "Hem": {
+    "source": {
+      "id": "1789",
+      "title": "Flag #3",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/1789.wav",
+      "url": "https://bigsoundbank.com/flag-3-s1789.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 3.9119375,
+      "channels": 2,
+      "sha256": "6f5e5d4f1a1fb5abd4e956ed42a466e5b2ca9f1e626eb2bc10409f6d830691e2"
+    },
+    "file": "Hem.wav",
+    "frames": [
+      0,
+      187773
+    ],
+    "bits": 24,
+    "channels": 2,
+    "sha256": "2e808fe0c75e398300f01e173ea8bea623536100cf7a77c8c5a03d440df489b0"
+  },
+  "Sail": {
+    "source": {
+      "id": "1633",
+      "title": "Flag in the Wind #2",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/1633.wav",
+      "url": "https://bigsoundbank.com/flag-in-the-wind-2-s1633.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 63.3540625,
+      "channels": 1,
+      "sha256": "59fc00590ba36f94f88b8d11283362907be7a399db5120dd57594526fbf30398"
+    },
+    "file": "Sail.wav",
+    "frames": [
+      384000,
+      1680000
+    ],
+    "bits": 24,
+    "channels": 1,
+    "sha256": "5f92a38bae4829077b444e40ad6c06ce18d33421b3552e2c2c1f0f830bfeff81"
+  },
+  "Earth": {
+    "source": {
+      "id": "2752",
+      "title": "Trafic at the Geofón",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/2752.wav",
+      "url": "https://bigsoundbank.com/trafic-at-the-geofon-s2752.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 142.1855,
+      "channels": 1,
+      "sha256": "f18f9ed1b221afc7e4999109888fa21720e5c797d81f619154306a40bc72e645"
+    },
+    "file": "Earth.wav",
+    "frames": [
+      1440000,
+      3024000
+    ],
+    "bits": 24,
+    "channels": 1,
+    "sha256": "4efd05e52b4c60b3aa78ccf24bfdb100361835358b4d18be8a718de0b655a834"
+  },
+  "Roll": {
+    "source": {
+      "id": "3113",
+      "title": "Thunder #2",
+      "author": "Joseph SARDIN & Axeline T.",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/3113.wav",
+      "url": "https://bigsoundbank.com/thunder-2-s3113.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 5.029916666666667,
+      "channels": 1,
+      "sha256": "88b9cc1944d63662da3989114683ac616b0e93480d8b5fe4547fca7f52de17c2"
+    },
+    "file": "Roll.wav",
+    "frames": [
+      0,
+      241436
+    ],
+    "bits": 24,
+    "channels": 1,
+    "sha256": "0fceadda9180d14004e32679045f1e7a2a7a1fd866f65ce464e4b74aeff24bf1"
+  },
+  "Joint": {
+    "source": {
+      "id": "0616",
+      "title": "Creaking metallic door",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/0616.wav",
+      "url": "https://bigsoundbank.com/creaking-metallic-door-s0616.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 82.25316666666667,
+      "channels": 1,
+      "sha256": "7095712d8a36ad71890eeac768ddc6dabcfd8894bef70dba20d430e8745c2bdd"
+    },
+    "file": "Joint.wav",
+    "frames": [
+      1416000,
+      1704000
+    ],
+    "bits": 16,
+    "channels": 1,
+    "sha256": "e4adb36f6ab7c10667d82bfe80e7f9a564e9a45ac7e0ba063632955a3e962e5b"
+  },
+  "Bearing": {
+    "source": {
+      "id": "1093",
+      "title": "Swing, very loaded",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/1093.wav",
+      "url": "https://bigsoundbank.com/swing-very-loaded-s1093.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 34.24820833333333,
+      "channels": 1,
+      "sha256": "0ba99cf4e4bc4a6080278575a05aa495cb8bb2dbb02d32fd36fc8058e68a8cf9"
+    },
+    "file": "Bearing.wav",
+    "frames": [
+      355200,
+      657600
+    ],
+    "bits": 16,
+    "channels": 1,
+    "sha256": "232bc151e01b67c26f86783f435938daeec72e5bdfa154c5ebe2b0da3ef628e2"
+  },
+  "Edge": {
+    "source": {
+      "id": "0235",
+      "title": "Iron bar falls #2",
+      "author": "DenisChardonnet",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/0235.wav",
+      "url": "https://bigsoundbank.com/iron-bar-falls-2-s0235.html",
+      "license": "CC0",
+      "rate": 44100,
+      "duration": 1.1345351473922902,
+      "channels": 1,
+      "sha256": "9ce86b2c5bae13b478ecbb8e02c07d9ef00db5d48eebd4ebb09b9338b10a7632"
+    },
+    "file": "Edge.wav",
+    "frames": [
+      0,
+      50033
+    ],
+    "bits": 16,
+    "channels": 1,
+    "sha256": "ab5ecb2209c0ed002698a3ce9ce8364b05efb7d39a3c171fa85b3f66b04ca530"
+  },
+  "Plate": {
+    "source": {
+      "id": "1771",
+      "title": "Falling sheet steel bar #1",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/1771.wav",
+      "url": "https://bigsoundbank.com/falling-sheet-steel-bar-1-s1771.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 1.0261875,
+      "channels": 1,
+      "sha256": "780f68676cb6e23f282c1433bc5e895b6fe009d0197c328748f0754510918d12"
+    },
+    "file": "Plate.wav",
+    "frames": [
+      0,
+      49257
+    ],
+    "bits": 24,
+    "channels": 1,
+    "sha256": "cabf7181aaea6cfe141e1d1f7e26cd72c4a7d3ff25b2470a9c184cdd2feeb76a"
+  },
+  "Gate": {
+    "source": {
+      "id": "0303",
+      "title": "Grinding Metal Gate #1",
+      "author": "DenisChardonnet",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/0303.wav",
+      "url": "https://bigsoundbank.com/grinding-metal-gate-1-s0303.html",
+      "license": "CC0",
+      "rate": 44100,
+      "duration": 1.2074603174603176,
+      "channels": 2,
+      "sha256": "a693fe3443c73bc019a42d0cba61b049b08de9c8cc2bedd28e1bd5d2f6f8de62"
+    },
+    "file": "Gate.wav",
+    "frames": [
+      0,
+      53249
+    ],
+    "bits": 16,
+    "channels": 2,
+    "sha256": "48fc6899851386dd2037376d7aa6b8171aa54c7301d569155536036d95a305c1"
+  },
+  "Foundry": {
+    "source": {
+      "id": "0749",
+      "title": "Metallurgical factory",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/0749.wav",
+      "url": "https://bigsoundbank.com/metallurgical-factory-s0749.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 524.4625625,
+      "channels": 2,
+      "sha256": "f52ac0486d1855d601ce8622f62c760d2252f184258e15cbb0b6ddb43fa36ce9"
+    },
+    "file": "Foundry.wav",
+    "frames": [
+      432000,
+      960000
+    ],
+    "bits": 16,
+    "channels": 1,
+    "sha256": "76a59000464805196214570fa2bbb49b3522370cb3b1085edf8c4fbf86f33d68"
+  },
+  "Mill": {
+    "source": {
+      "id": "0749",
+      "title": "Metallurgical factory",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/0749.wav",
+      "url": "https://bigsoundbank.com/metallurgical-factory-s0749.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 524.4625625,
+      "channels": 2,
+      "sha256": "f52ac0486d1855d601ce8622f62c760d2252f184258e15cbb0b6ddb43fa36ce9"
+    },
+    "file": "Mill.wav",
+    "frames": [
+      13104000,
+      13488000
+    ],
+    "bits": 16,
+    "channels": 1,
+    "sha256": "34ef5127ee5c7843885515e5c0e4bf70e53e4444724577879d26aab53d99097f"
+  },
+  "Shackle": {
+    "source": {
+      "id": "0359",
+      "title": "Heavy chain",
+      "author": "DenisChardonnet",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/0359.wav",
+      "url": "https://bigsoundbank.com/heavy-chain-s0359.html",
+      "license": "CC0",
+      "rate": 44100,
+      "duration": 4.173786848072562,
+      "channels": 2,
+      "sha256": "48efcc0364bf98a47a622b7642254b3e885378f8a241b99885ba5781f3a6c41d"
+    },
+    "file": "Shackle.wav",
+    "frames": [
+      0,
+      184064
+    ],
+    "bits": 16,
+    "channels": 1,
+    "sha256": "6a64e707a19bfc2ec7ff84559ebf7596d621bad61fd30a6ddf607c1dfae38d08"
+  },
+  "Slab": {
+    "source": {
+      "id": "1776",
+      "title": "Fall 2 sheet steel bars #1",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/1776.wav",
+      "url": "https://bigsoundbank.com/fall-2-sheet-steel-bars-1-s1776.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 3.4124583333333334,
+      "channels": 1,
+      "sha256": "30cc71b0d17a362fb4aa52d45ab325c350d17b27f4fad48babbc43d138dc5f10"
+    },
+    "file": "Slab.wav",
+    "frames": [
+      0,
+      163798
+    ],
+    "bits": 24,
+    "channels": 1,
+    "sha256": "95686b000c8687ba482c85a2002cdc12c4ea308d6ce71585df555866cf14adbe"
+  },
+  "Teeth": {
+    "source": {
+      "id": "1134",
+      "title": "Manual chain hoist, downhill",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/UPLOAD/bwf-en/1134.wav",
+      "url": "https://bigsoundbank.com/manual-chain-hoist-downhill-s1134.html",
+      "license": "CC0",
+      "rate": 48000,
+      "duration": 20.27025,
+      "channels": 1,
+      "sha256": "b4d85180374ce7a918eb706d9ac7af6cdc8cf61a2dc0129fc35f98c8731d4f0b"
+    },
+    "file": "Teeth.wav",
+    "frames": [
+      312000,
+      571200
+    ],
+    "bits": 16,
+    "channels": 1,
+    "sha256": "26466c4b9d0f34b621eb286c94a10ab1a2fb5a75aa5f11f240eb0376437357bc"
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "film/assets/foley/Bearing.wav": {
+    "bytes": 604844,
+    "sha256": "232bc151e01b67c26f86783f435938daeec72e5bdfa154c5ebe2b0da3ef628e2"
+  },
+  "film/assets/foley/Birds.wav": {
+    "bytes": 1152044,
+    "sha256": "0a5a4ad2bec30691d1e7e9e96466c16db4df66def09905f6982421bccd28cbbd"
+  },
+  "film/assets/foley/Canvas.wav": {
+    "bytes": 699428,
+    "sha256": "8f5c7d0e80191d1a530ed574b2303f13f7787769e2cc9642cc6b7c58bf955c75"
+  },
+  "film/assets/foley/Earth.wav": {
+    "bytes": 4752044,
+    "sha256": "4efd05e52b4c60b3aa78ccf24bfdb100361835358b4d18be8a718de0b655a834"
+  },
+  "film/assets/foley/Edge.wav": {
+    "bytes": 100110,
+    "sha256": "ab5ecb2209c0ed002698a3ce9ce8364b05efb7d39a3c171fa85b3f66b04ca530"
+  },
+  "film/assets/foley/Fold.wav": {
+    "bytes": 805894,
+    "sha256": "a9b126400c2ceaca7d93db134f0da4240516b1f5be006079ca1b2102b67ebf16"
+  },
+  "film/assets/foley/Foundry.wav": {
+    "bytes": 1056044,
+    "sha256": "76a59000464805196214570fa2bbb49b3522370cb3b1085edf8c4fbf86f33d68"
+  },
+  "film/assets/foley/Gate.wav": {
+    "bytes": 213040,
+    "sha256": "48fc6899851386dd2037376d7aa6b8171aa54c7301d569155536036d95a305c1"
+  },
+  "film/assets/foley/Grit.wav": {
+    "bytes": 960818,
+    "sha256": "237f0c18af1e6176cfd76cd9517ea78d8c270093932cf19514b6b2e7a5093f0a"
+  },
+  "film/assets/foley/Hem.wav": {
+    "bytes": 1126682,
+    "sha256": "2e808fe0c75e398300f01e173ea8bea623536100cf7a77c8c5a03d440df489b0"
+  },
+  "film/assets/foley/Joint.wav": {
+    "bytes": 576044,
+    "sha256": "e4adb36f6ab7c10667d82bfe80e7f9a564e9a45ac7e0ba063632955a3e962e5b"
+  },
+  "film/assets/foley/Mill.wav": {
+    "bytes": 768044,
+    "sha256": "34ef5127ee5c7843885515e5c0e4bf70e53e4444724577879d26aab53d99097f"
+  },
+  "film/assets/foley/Pass.wav": {
+    "bytes": 1234844,
+    "sha256": "5f69d3fe7b4ef181f5bf82d96af794d2aaa53469b5ffc5322c66048c31f7dc94"
+  },
+  "film/assets/foley/Plate.wav": {
+    "bytes": 147815,
+    "sha256": "cabf7181aaea6cfe141e1d1f7e26cd72c4a7d3ff25b2470a9c184cdd2feeb76a"
+  },
+  "film/assets/foley/Rail.wav": {
+    "bytes": 2016044,
+    "sha256": "50515cd291107507059ee782cd7eb0caffc63ed375b93a00855871462292f377"
+  },
+  "film/assets/foley/Road.wav": {
+    "bytes": 7488044,
+    "sha256": "b801a182cfa03e40e642dc55323c6eef2d369be03586f9538e5868cc1a479e79"
+  },
+  "film/assets/foley/Roll.wav": {
+    "bytes": 724352,
+    "sha256": "0fceadda9180d14004e32679045f1e7a2a7a1fd866f65ce464e4b74aeff24bf1"
+  },
+  "film/assets/foley/Rookery.wav": {
+    "bytes": 792044,
+    "sha256": "061b96ffd80763d81afaad292782e40a937fbe7563958b08219003db84b1be80"
+  },
+  "film/assets/foley/Sail.wav": {
+    "bytes": 3888044,
+    "sha256": "5f92a38bae4829077b444e40ad6c06ce18d33421b3552e2c2c1f0f830bfeff81"
+  },
+  "film/assets/foley/Shackle.wav": {
+    "bytes": 368172,
+    "sha256": "6a64e707a19bfc2ec7ff84559ebf7596d621bad61fd30a6ddf607c1dfae38d08"
+  },
+  "film/assets/foley/Slab.wav": {
+    "bytes": 491438,
+    "sha256": "95686b000c8687ba482c85a2002cdc12c4ea308d6ce71585df555866cf14adbe"
+  },
+  "film/assets/foley/Stone.wav": {
+    "bytes": 2544804,
+    "sha256": "2921aa401ed6397721f601732b0d0411a3e63e94206d83c78487f575ef278a91"
+  },
+  "film/assets/foley/Teeth.wav": {
+    "bytes": 518444,
+    "sha256": "26466c4b9d0f34b621eb286c94a10ab1a2fb5a75aa5f11f240eb0376437357bc"
+  },
+  "film/assets/foley/Tyres.wav": {
+    "bytes": 6518300,
+    "sha256": "a294563671cabb6400a482a28b753d07c3687d0e72e95245a5c4b63f2c683268"
+  },
+  "film/assets/foley/Water.wav": {
+    "bytes": 4320044,
+    "sha256": "b7be3be946d41d52223367fb85ec7e51cbdda851c8ff3839a79f1bd458208c0e"
+  },
+  "film/press/type/ttf/ForthHan.ttf": {
+    "bytes": 43484,
+    "sha256": "07e70b494d8fca816e756df5ff2e388dead90454c4ca92d12ca8e4c2d3027be7"
+  },
+  "film/press/type/ttf/ForthLatin.ttf": {
+    "bytes": 16120,
+    "sha256": "48cfccec41b8a1ccd09435b296d60587d4ed99efd282a29c6e2e45c997c9d4f3"
+  },
+  "film/source_audio/air/02.wav": {
+    "bytes": 529964,
+    "sha256": "615df8dc694ee1ab2804ba410fa6e5d647a60214bc76255f0461c626376fb45b"
+  },
+  "film/source_audio/air/10.wav": {
+    "bytes": 276524,
+    "sha256": "2fae0ef2de1d2d47ab6875023e5bf58b28e0e33ba190265152bfb89db84b3f55"
+  },
+  "film/source_audio/air/14.wav": {
+    "bytes": 460844,
+    "sha256": "3655ba946566f009515b8455732f4ce9a22dc6f4494583887b8a2fbaaccdd431"
+  },
+  "film/source_audio/air/15.wav": {
+    "bytes": 299564,
+    "sha256": "0cadf7a2ccf7cd4d6bcacd9ff10cf9ebb7880fd6b34ecd17d9e304999d347eb5"
+  },
+  "film/source_audio/air/18.wav": {
+    "bytes": 599084,
+    "sha256": "f91669220c3d47ba13d90b27bdc0f0b279adc6a3038a1e3769900731ac43aa50"
+  },
+  "film/source_audio/alts/3g.wav": {
+    "bytes": 806444,
+    "sha256": "31ddaa27baded88bce1f74e1251f8e9ce0147e41dc3c120f479e75f828781e4e"
+  },
+  "film/source_audio/alts/4d.wav": {
+    "bytes": 529964,
+    "sha256": "6f89e1f23b456e70a4d4dac6fe376f4b67880ae405e249845aeeac01c1f0a2f8"
+  },
+  "film/source_audio/alts/8d.wav": {
+    "bytes": 207404,
+    "sha256": "d773b2604c857a52a2f2936e6dda09d3aaac7af526fb8932705c0f2a1531a891"
+  },
+  "film/source_audio/alts/ch1.wav": {
+    "bytes": 783404,
+    "sha256": "1489d7bebdc500be51d27a32a73f16886ed035623d92efbce234443a2329434d"
+  },
+  "film/source_audio/fright/p17.wav": {
+    "bytes": 414764,
+    "sha256": "6c16b379ab80e0ab6ebd6fcc6494346ad96da307f3ef57fa7cbe84cf643bad74"
+  },
+  "film/source_audio/read/5j.wav": {
+    "bytes": 460844,
+    "sha256": "62a5e707acc954ffc0b9f7abf5a38c00c0b7a1a42a9cdd79a2f20e79edd97519"
+  },
+  "film/source_audio/read/7j.wav": {
+    "bytes": 737324,
+    "sha256": "0bef2043b1ef57d29dd2cf80d5f0706001b47237a89afb216d596d6de224049b"
+  },
+  "film/source_audio/read/9j.wav": {
+    "bytes": 230444,
+    "sha256": "64986561df420b87448baca38a40e1f12dc097ba8be586001a5927828aa4d4ee"
+  },
+  "film/source_audio/study/b02.wav": {
+    "bytes": 460844,
+    "sha256": "1d325b00bd52172c5fc8f2da2f5bc57979b96a78644e4a9fb11f92dc3431a96a"
+  },
+  "film/source_audio/study/b60.wav": {
+    "bytes": 276524,
+    "sha256": "349ad21cd9dd8f19470368c660063cb8b2be5af7ba3d4ae6ed3044bb7ef7924d"
+  },
+  "film/source_audio/take/1a.wav": {
+    "bytes": 599084,
+    "sha256": "aedb0e9e1bea6eb8eb9a6111ed73a5b087da6707a02ee4e3c662a5383db694e2"
+  },
+  "film/source_audio/take/2b.wav": {
+    "bytes": 253484,
+    "sha256": "188feef777abca8df7de81dc251357d85f7bdc6f28eee0f279fe7179944d994f"
+  },
+  "src/chroma.npz": {
+    "bytes": 41713774,
+    "sha256": "ad13469f87c344a2be957778b93d4b7967bb0845ed71729bb0638f5c7db3126c"
+  },
+  "src/measured.npz": {
+    "bytes": 526774,
+    "sha256": "dc4f4a3e1328e525ad40ab77d0e6c3e88f32de0c136e632250a039bb2b50a8a2"
+  },
+  "src/micro.npz": {
+    "bytes": 47077369,
+    "sha256": "b4a633647b829c13f1fc7959c779df145c59e5456b31c29b59b0bedacae192da"
+  },
+  "src/oblique.npz": {
+    "bytes": 627017,
+    "sha256": "9fcb50be45c7084f1a400f2d83465c2636a5d2c061e227fa4c345513d85b292a"
+  },
+  "src/optics_maps/Capillary_L.png": {
+    "bytes": 429290,
+    "sha256": "5c6bd5907f2e4ea8b1631e21d210b61193dff41bd5b6f5a93cc85044aafc0ca2"
+  },
+  "src/optics_maps/Capillary_R.png": {
+    "bytes": 436377,
+    "sha256": "ba6118b5735422f382524be4666df1077e8d1645abc92b220e0def36af268c4c"
+  },
+  "src/optics_maps/Interface_L.png": {
+    "bytes": 1565341,
+    "sha256": "a150b9b9885c590990eb723b94d4cdab22bd3baa7131edd4be159d3c88bf6b22"
+  },
+  "src/optics_maps/Interface_R.png": {
+    "bytes": 1557593,
+    "sha256": "d802b84b9af901929df675e784b59f9dea67a22c80a0e3211243b87bf34320ce"
+  },
+  "src/optics_maps/Iris_L.png": {
+    "bytes": 2119914,
+    "sha256": "65390a898809a03b3bf1de0afe605f81696f4e4944d6f5e937fe0cae2bf594ef"
+  },
+  "src/optics_maps/Iris_R.png": {
+    "bytes": 2122274,
+    "sha256": "4f955a6e0646ed3b4d296dd4665b1d96f2c66a3d5a53d4f536c01c582495605e"
+  },
+  "src/optics_maps/Stroma_L.png": {
+    "bytes": 3330674,
+    "sha256": "2c0e78f03eb2a2be9af54f0246de93214defd879357c48966b65976a932a5c96"
+  },
+  "src/optics_maps/Stroma_R.png": {
+    "bytes": 3332562,
+    "sha256": "09e259c487e703573d8de1aa8912cb0ca7f6a8b53c040ad753ccb8e3ea316f61"
+  },
+  "src/optics_maps/Tunic_L.png": {
+    "bytes": 1013546,
+    "sha256": "f4e9610e92cad00b490f279829e0f3a48d03e35f1d80eadf63c5d517bf9fc639"
+  },
+  "src/optics_maps/Tunic_R.png": {
+    "bytes": 1008923,
+    "sha256": "aafe9aa334fae7bc992a5fc372a713be058db4198152b173fb74d0971dfbac67"
+  },
+  "src/pairs.npz": {
+    "bytes": 1005178,
+    "sha256": "0944341d0a7405de8d0125007129bc980d1004cecd3237cf3ea91f76ba0763a7"
+  }
+}

@@ -1,0 +1,7 @@
+-r film/requirements.txt
+shapely==2.2.0
+pyproj==3.8.0
+mapbox-earcut==2.1.0
+triangle==20250106
+py-straight-skeleton==0.1.0
+Pillow==12.2.0

@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ian McKellen · The Iron Ring</title>
+<style>
+:root{color-scheme:dark;--text:#eeeae2;--muted:#b8b6b3;--gold:#d7b38b;--line:#373639;--serif:Georgia,'Times New Roman','Songti SC',SimSun,serif}
+*{box-sizing:border-box}
+html{background:#111215;color:var(--text);font:16px/1.55 system-ui,'Microsoft YaHei',sans-serif;scroll-padding-top:1em}
+body,figure,h1,h2,h3,p{margin:0}
+main,header,footer{width:min(92vw,1440px);margin:auto}
+header,nav,footer,.links,.row,figcaption,.modalbar,.controls{display:flex;align-items:center;gap:1em;flex-wrap:wrap}
+header,footer,.row,figcaption,.modalbar{justify-content:space-between}
+header{padding:25px 0;font-size:14px}
+a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
+header a,footer a{text-decoration:none}
+header strong,.mark,.no{font-family:var(--serif);letter-spacing:.18em;font-weight:400}
+.no,.mark{font-size:14px;color:var(--gold)}
+button{border:0;font:inherit;background:none;padding:0;color:inherit;cursor:pointer}
+a:hover,button:hover{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+img{display:block;width:100%;height:auto}
+.hero{overflow:hidden;position:relative;background:#252527}
+.hero>img{height:min(49.5vw,780px);object-fit:cover;object-position:44% 47%}
+.intro{position:absolute;left:70.2%;right:2%;top:50%;transform:translateY(-50%);text-shadow:0 2px 18px #080808}
+h1,h2,h3{font-family:var(--serif);font-weight:400}
+h1{font-size:clamp(42px,5.68vw,90px);letter-spacing:-.045em;line-height:.92;margin:.24em 0 .35em}
+.intro p{color:#e0dcd6;letter-spacing:.06em;font-size:14px}
+.intro button{margin-top:1.8em;font-size:16px;border-bottom:1px solid var(--gold);padding-bottom:5px}
+.row{padding:22px 0;border-bottom:1px solid var(--line);font-size:14px}
+.controls{gap:1.8em}
+.links{gap:1.2em;font-size:14px}
+.sub{color:var(--muted);font-size:14px}
+section{margin:5.5em auto}
+.head{display:flex;align-items:baseline;gap:.95em;margin-bottom:1.4em;flex-wrap:wrap}
+h2{font-size:clamp(26px,3vw,42px);letter-spacing:.015em}
+.head .sub{margin-left:auto}
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 13px}
+.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+#covers{grid-template-columns:4fr 3fr}
+#wide{margin-top:2.2em}
+figure button{display:block;width:100%;overflow:hidden;background:#191a1e;cursor:zoom-in}
+figure img{transition:transform .32s ease}
+figure button:hover img{transform:scale(1.022)}
+#archive img{aspect-ratio:1/1;object-fit:contain}
+figcaption{font-size:14px;color:#dfdbd3;padding-top:12px;gap:.55em}
+small,.links span{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.study{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:7%;padding:0 6%}
+.pair{overflow:hidden;position:relative;--where:58%;background:#242528}
+.pair .color{position:absolute;inset:0;height:100%;clip-path:inset(0 calc(100% - var(--where)) 0 0)}
+.pair .rule{position:absolute;top:0;bottom:0;left:var(--where);width:1px;background:#f7ead7;pointer-events:none}
+.rule:after{content:'‹  ›';position:absolute;top:69%;transform:translateX(-50%);background:#111318d9;border:1px solid #e2d1bf;border-radius:50%;width:41px;height:41px;text-align:center;font-size:22px;line-height:37px;color:white}
+.pair input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.pair:focus-within{outline:2px solid var(--gold);outline-offset:4px}
+.study h2{margin:12px 0 14px}
+.study p{max-width:28em;color:var(--muted);line-height:1.95}
+#studies{display:block;margin-top:1.5em}
+#studies figcaption{height:4.1em;border-top:1px solid var(--line);padding:0}
+#studies button{display:none}
+footer{border-top:1px solid var(--line);padding:25px 0 40px;font-size:14px;color:var(--muted)}
+dialog{position:fixed;inset:0;border:none;padding:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;background:#0c0d0ffb;color:inherit}
+dialog[open]{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px}
+dialog::backdrop{background:black}
+dialog img,video{max-height:calc(100dvh - 140px);width:100%;object-fit:contain;min-height:0}
+dialog img{width:auto;max-width:96vw}
+video{width:min(96vw,2560px)}
+.modalbar{width:min(96vw,1400px);padding:6px 8px}
+.modalbar button{min-width:2em;padding:4px}
+.close{font-size:25px}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:910px){
+  .intro p{font-size:13px;letter-spacing:0}
+  .intro button{font-size:14px;margin-top:1.2em}
+  .intro{left:70%}
+  .head .sub{margin-left:0}
+  .study{padding:0;gap:4%}
+  .photos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .controls{gap:1.1em}
+}
+@media(max-width:700px){
+  header,footer,.row{gap:.7em}
+  header{padding:15px 0}
+  header strong{font-size:13px}
+  nav{font-size:13px}
+  .hero>img{height:auto;aspect-ratio:1.2;object-position:18% 50%}
+  .intro{position:static;transform:none;background:#111215;padding:23px 0 6px}
+  h1{font-size:clamp(36px,10vw,66px);line-height:1.1;letter-spacing:-.03em}
+  h1 br{display:none}
+  .intro button{margin-top:1.1em}
+  section{margin:3.3em auto}
+  .head{gap:5px 12px}
+  .head .sub{width:100%;font-size:13px}
+  .study,#covers,.two{display:grid;grid-template-columns:1fr;gap:22px}
+  .study{display:flex;flex-direction:column-reverse;align-items:stretch}
+  #studies{margin-top:14px}
+  #studies figcaption{height:3.4em}
+  figcaption{font-size:13px}
+  figcaption small{display:none}
+  .links{font-size:13px;gap:9px}
+  .modalbar{font-size:14px}
+  .controls{gap:12px}
+}
+@media(prefers-reduced-motion:reduce){figure img{transition:none}figure button:hover img{transform:none}}
+</style>
+</head>
+<body id="top">
+<header><strong>IAN McKELLEN</strong><nav><a href="#cover">封面</a><a href="#portrait">肖像</a><a href="#study">灰模</a><a href="#screen">剧照</a><a href="#collection">原作</a></nav></header>
+<main>
+<div class="hero">
+<img src="Stills/Sovereign.jpg" alt="戴着酒红色头盔的埃里克" width="3840" height="2160">
+<div class="intro">
+<div class="mark">MAGNETO</div><h1>The Iron <br>Ring</h1>
+<p>爱丁堡 · 62.5 秒 · 30 fps</p>
+<button data-play="zh">▶　播放中文字幕版</button>
+</div>
+</div>
+<div class="row">
+<div class="controls"><button data-play="en">播放英文字幕版</button><button data-play="tail">从 00:50 看动态灰模</button></div>
+<div class="links"><a id="zh" href="Bilibili/The_Iron_Ring_ZH.mp4" download>B 站 · 2560 × 1072</a><a id="en" href="X/The_Iron_Ring_EN.mp4" download>X · 1920 × 804</a></div>
+</div>
+<section id="cover">
+<div class="head"><span class="no">01</span><h2>封面</h2><p class="sub">两种画幅独立取景，右下角留出时长标记的位置。</p></div>
+<div class="photos" id="covers"></div>
+</section>
+<section id="portrait">
+<div class="head"><span class="no">02</span><h2>同一张脸</h2><p class="sub">六个神态 · 点击放大，方向键切换</p></div>
+<div class="photos" id="portraits"></div>
+<div class="photos two" id="wide"></div>
+</section>
+<section id="study" class="study">
+<div class="pair">
+<img src="Stills/22_Foundry_Clay.jpg" width="1360" height="1677" alt="灰模">
+<img class="color" src="Stills/22_Foundry.jpg" width="2400" height="2960" alt="相同神态与机位的彩色渲染">
+<div class="rule"></div>
+<input aria-label="拖动比较渲染和灰模" type="range" value="58" min="0" max="100">
+</div>
+<div><span class="no">03　/　FOUNDRY</span><h2>决意与倾听</h2>
+<p>拖动分界线，观察眼睑和嘴角。两张图用同一副表情，把「决意」和「倾听」按六比四混合，再把力度收至 85%。右侧去掉了皮肤贴图、微位移与毛发。</p>
+<div id="studies"></div>
+</div></section>
+<section id="screen">
+<div class="head"><span class="no">04</span><h2>桥上的五十秒</h2><p class="sub">从无字幕母版选出的八帧 · 2560 × 1072</p></div>
+<div class="photos two" id="stills"></div></section>
+<section id="collection">
+<div class="head"><span class="no">05</span><h2>最初的十五张</h2><p class="sub">保留最初的构图、不同光线与四个灰模角度。</p></div>
+<div class="photos" id="archive"></div></section>
+</main>
+<footer><span>独立同人短片　·　Blender / Cycles　·　合成英语对白</span><a href="#top">回到顶部 ↑</a></footer>
+<dialog id="lightbox" aria-label="照片">
+<div class="modalbar"><strong id="caption"></strong><button class="close" aria-label="关闭照片" onclick="box.close()">×</button></div>
+<img id="large" alt="">
+<div class="modalbar"><div class="controls"><button onclick="next(-1)">← 上一张</button><button onclick="next(1)">下一张 →</button></div><div id="save" class="links"></div></div>
+</dialog>
+<dialog id="cinema" aria-label="播放短片">
+<div class="modalbar"><span id="format"></span><button class="close" aria-label="关闭视频" onclick="cinema.close()">×</button></div>
+<video controls playsinline preload="none"></video>
+<div class="modalbar"><button id="language">切换字幕</button><a id="external">直接打开视频 ↗</a></div>
+</dialog>
+<script>
+const data=/*PHOTOGRAPHS*/[]
+const byId=id=>document.getElementById(id)
+const box=byId('lightbox'), big=byId('large'), cinema=byId('cinema'), video=cinema.querySelector('video')
+const buttons=o=>'<a download href="'+o.jpg+'">JPG ↓</a>'+(o.png?'<a download href="'+o.png+'">PNG ↓</a>':'')
+let current=0
+for (const [i,o] of data.entries()){
+  const fig=document.createElement('figure')
+  const id=o.key.includes('_')&&!o.key.startsWith('Cover')?o.key.split('_')[0]+'　':''
+  fig.innerHTML='<button type="button" aria-label="放大'+o.name+'"><img width="'+o.w+'" height="'+o.h+'" alt="'+o.name+'" loading="lazy" src="'+o.jpg+'"></button>'+
+     '<figcaption><span>'+id+o.name+'　<small>'+o.w+' × '+o.h+'</small></span><div class="links">'+buttons(o)+'</div></figcaption>'
+  fig.querySelector('button').addEventListener('click',()=>show(i))
+  byId(o.group).append(fig)
+}
+function show(i){
+  current=(i+data.length)%data.length
+  const o=data[current]
+  big.src=o.jpg
+  big.alt=o.name
+  byId('caption').textContent=o.name+'　·　'+o.w+' × '+o.h
+  byId('save').innerHTML='<a href="'+o.jpg+'" target="_blank" rel="noopener">原尺寸 ↗</a>'+buttons(o)
+  if(!box.open)box.showModal()
+}
+function next(dir){show(current+dir)}
+box.addEventListener('keydown',e=>{
+  if(['ArrowLeft','ArrowRight'].includes(e.key)){
+    e.preventDefault()
+    next(e.key==='ArrowRight'?1:-1)
+  }
+})
+for(const d of [box,cinema])d.addEventListener('click',e=>{if(e.target===d)d.close()})
+const range=document.querySelector('.pair input')
+function slide(){range.parentNode.style.setProperty('--where',range.value+'%')}
+range.addEventListener('input',slide)
+slide()
+let playing='zh'
+function play(lang,at=0,running=true){
+  playing=lang
+  const en=lang==='en'
+  byId('format').textContent=en?'X　·　English　·　1920 × 804':'B 站　·　简体中文　·　2560 × 1072'
+  byId('external').href=byId(lang).href
+  byId('language').textContent=en?'切换到中文字幕':'切换到英文字幕'
+  if(!cinema.open)cinema.showModal()
+  video.src=byId(lang).href
+  video.preload='auto'
+  video.currentTime=at
+  if(running)video.play().catch(()=>{})
+}
+document.querySelectorAll('[data-play]').forEach(b=>b.addEventListener('click',()=>{
+  const target=b.dataset.play
+  play(target==='en'?'en':'zh',target==='tail'?50:0)
+}))
+byId('language').addEventListener('click',()=>play(playing==='zh'?'en':'zh',video.currentTime,!video.paused))
+cinema.addEventListener('close',()=>{video.pause();video.removeAttribute('src');video.load()})
+</script></body></html>

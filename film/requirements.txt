@@ -1,0 +1,12 @@
+numpy==2.5.5
+scipy==1.18.1
+opencv-python-headless==5.1.0.95
+numba==0.68.1
+llvmlite==0.50.0
+threadpoolctl==3.8.0
+OpenEXR==3.5.5
+opencolorio==2.6.0
+moderngl==5.13.0
+glcontext==3.2.0
+pyloudnorm==0.2.0
+soundfile==0.14.0
