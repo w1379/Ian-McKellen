@@ -2,11 +2,17 @@
 
 [English](README.en.md)　/　[创作提示词](docs/prompt.md)　/　[重建头雕](REBUILD.md)　/　[拍摄短片](docs/film.md)　/　[许可与署名](THIRD_PARTY.md)
 
+**GPT-6.3 Astra · Codex · Blender · Python**
+
+**[观看《万磁王 · 钢铁巨环》与灰模对比](https://w1379.com/works/iron-ring/)**　/　[哔哩哔哩](https://www.bilibili.com/video/BV1HsmXzXESD/)　/　[X](https://x.com/w1379_/status/2133388597793558759)
+
 ![韦弗利桥上的埃里克，短片第一帧](docs/gallery/bridge.webp)
 
-**《万磁王 · 钢铁巨环》**　雨后的爱丁堡，两个老朋友还在为一盘没下完的棋争论。查尔斯忽然不说话了。
+雨后的爱丁堡，两个老朋友还在为一盘没下完的棋争论。查尔斯忽然不说话了。
 
-这是一个用 Python 在 Blender 中制作的数字肖像和一部 50 秒的同人短片。项目从空场景构建戴盔的头部，再让这张脸说话、倾听和思考。下图左右两侧的眼睑、嘴角和颊部来自同一套网格与表情控制。
+我在 Codex 中用 GPT-6.3 Astra 编写 Python 脚本，从 Blender 的空场景开始，重建了伊恩·麦克莱恩（Ian McKellen）饰演的万磁王（Magneto）。我给这张脸加上表情和口型，拍成了 50 秒的同人短片《钢铁巨环》（The Iron Ring）。
+
+下图是同一机位、同一表情的渲染与灰模。拖动[作品页上的滑块](https://w1379.com/works/iron-ring/#portrait)，可以逐一对照眼睑、嘴角和脸颊的细节。
 
 <p align="center">
   <a href="docs/gallery/foundry.webp"><img src="docs/gallery/foundry.webp" width="49%" alt="决意与倾听"></a>

@@ -2,11 +2,17 @@
 
 [中文版](README.md)　/　[Creative prompts](docs/prompt.en.md)　/　[Portrait](docs/portrait.md)　/　[Film production](docs/film.md)　/　[Credits](THIRD_PARTY.md)
 
+**GPT-6.3 Astra · Codex · Blender · Python**
+
+**[Watch Magneto · The Iron Ring and compare the clay render](https://w1379.com/en/works/iron-ring/)**　/　[Bilibili](https://www.bilibili.com/video/BV1HsmXzXESD/)　/　[X](https://x.com/w1379_/status/2133388597793558759)
+
 ![The first frame on Waverley Bridge](docs/gallery/bridge.webp)
 
-**Magneto · The Iron Ring**　Two old friends are arguing about an unfinished game of chess. Halfway across Waverley Bridge, Charles falls silent.
+Two old friends are arguing about an unfinished game of chess. Halfway across Waverley Bridge, Charles falls silent.
 
-This repository contains a digital portrait of Ian McKellen and a 50-second fan film made with Python and Blender. The code builds a helmeted head in an empty scene, then gives it a conversation. These two portraits use the same camera and expression.
+I used GPT-6.3 Astra in Codex to write Python scripts that build a 3D portrait of Ian McKellen as Magneto from an empty Blender scene. I then animated the portrait for *The Iron Ring*, a 50-second fan film.
+
+The two images below show the same expression from the same camera. [Drag the slider](https://w1379.com/en/works/iron-ring/#portrait) to compare the eyelids, cheeks and corners of the mouth in clay and in the finished render.
 
 <p align="center">
   <a href="docs/gallery/foundry.webp"><img src="docs/gallery/foundry.webp" width="49%" alt="Resolve and attention"></a>
